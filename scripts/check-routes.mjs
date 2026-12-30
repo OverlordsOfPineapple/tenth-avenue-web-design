@@ -1,6 +1,7 @@
 import fs from "node:fs";
 
 const routes = {
+  "ai-search-optimisation": "AI Search Optimisation",
   services: "Web Design Services Australia",
   about: "About Tenth Avenue Web Design",
   process: "Web Design Process",
