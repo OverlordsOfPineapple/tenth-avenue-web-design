@@ -1,9 +1,0 @@
-.audit-strip {
-  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
-  gap:24px; padding:32px 5%; background:#0c0c10; color:white; border-block:1px solid #31242c;
-}
-.audit-strip h2 {font-size:clamp(21px,2vw,32px);line-height:1.1;letter-spacing:-.035em;text-transform:uppercase;margin:0}
-.audit-strip p,.audit-strip small {display:block;margin:6px 0 0;color:#ccc;line-height:1.5}
-.audit-strip strong {color:#ff4598}
-.audit-strip a {padding:14px 20px;border:2px solid #ff1682;border-radius:7px;font-weight:700;text-decoration:none;transition:background .18s}
-.audit-strip a:hover,.audit-strip a:focus-visible {color:black;background:#ff1682}
