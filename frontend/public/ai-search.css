@@ -1,0 +1,38 @@
+.audit {width:min(90%,1160px);margin:auto;line-height:1.55}
+.audit section {padding:clamp(44px,6vw,88px) 0;border-bottom:1px solid #333}
+.intro,.plans {display:grid;align-items:center;grid-template-columns:1.25fr 1fr;gap:6%}
+.audit h1,.audit h2,.audit h3 {text-transform:uppercase;letter-spacing:-.045em;line-height:1.02;margin:0}
+.audit h1 {font-size:clamp(40px,6vw,86px);font-weight:900}
+.audit em {color:#ff1682;font-style:normal;display:block}
+.audit h2 {font-size:clamp(30px,4vw,54px)}
+.audit h3 {font-size:clamp(21px,2vw,28px)}
+.audit p,.audit dd,.audit li {color:#d1d1d6;max-width:66ch}
+.audit .kicker {font-size:13px;text-transform:uppercase;letter-spacing:.11em;color:#ff539f;font-weight:bold;margin:0 0 18px}
+.audit .quote {margin-top:18px;white-space:normal;text-align:center;transition:transform .18s}
+.audit .quote:hover {transform:translateY(-2px)}
+.audit .primary {color:#070707;background:#ff318e}
+.audit .primary:hover {background:#ff63aa}
+.audit aside,.plans article {padding:clamp(20px,2.3vw,34px);background:#101013;border:1px solid #333;border-radius:14px}
+.audit blockquote {margin:0;font-size:clamp(21px,2vw,28px);line-height:1.25;font-weight:bold}
+.audit dl {margin:0;font-size:15px}
+.audit dt {font-weight:bold;margin-top:14px;border-top:1px solid #333;padding-top:12px}
+.audit dd {margin:0}
+.plans {grid-template-columns:repeat(3,1fr);align-items:stretch;gap:16px;margin-top:36px}
+.plans article {display:flex;flex-direction:column}
+.plans .offer {border-color:#ff1682;background:linear-gradient(#2c0d1c,#101013 60%)}
+.plans strong {font-size:50px;letter-spacing:-.05em}
+.plans p {margin:0}
+.plans ul {padding-left:18px;margin-bottom:30px}
+.plans li {margin-bottom:7px}
+.plans li::marker {color:#ff1682}
+.plans .quote {margin-top:auto;padding:12px 6px}
+.audit details {border-bottom:1px solid #333}
+.audit summary {font-weight:bold;padding:20px 0;cursor:pointer}
+.audit summary::marker {color:#ff1682}
+.audit details p {margin-top:0}
+.audit h2+details {margin-top:24px}
+@media(max-width:920px){
+  .plans,.intro {grid-template-columns:1fr;gap:24px}
+  .plans article {max-width:650px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.audit .quote:hover{transform:none}}

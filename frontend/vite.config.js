@@ -7,6 +7,7 @@ import { transform } from "lightningcss";
 const configDirectory = dirname(fileURLToPath(import.meta.url));
 const pageNames = [
   "services",
+  "ai-search-optimisation",
   "about",
   "process",
   "contact",
